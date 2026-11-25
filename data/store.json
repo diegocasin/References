@@ -1,0 +1,708 @@
+{
+ "nextId": 38,
+ "refs": [
+  {
+   "section": "ilustracion",
+   "title": "La gran ola de Kanagawa",
+   "author": "Katsushika Hokusai",
+   "tags": [
+    "grabado",
+    "ukiyo-e"
+   ],
+   "createdAt": 0,
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsunami_by_hokusai_19th_century.jpg?width=900"
+    }
+   ],
+   "link": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
+   "id": 1,
+   "decade": 0
+  },
+  {
+   "section": "ilustracion",
+   "title": "Job",
+   "author": "Alphonse Mucha",
+   "tags": [
+    "art nouveau",
+    "cartel"
+   ],
+   "createdAt": 1,
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mucha-job.jpg?width=900"
+    }
+   ],
+   "link": "https://commons.wikimedia.org/wiki/File:Mucha-job.jpg",
+   "id": 2,
+   "decade": 0
+  },
+  {
+   "section": "ilustracion",
+   "title": "The Peacock Skirt",
+   "author": "Aubrey Beardsley",
+   "tags": [
+    "blanco y negro",
+    "línea"
+   ],
+   "createdAt": 2,
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Peacock_Skirt_-_Aubrey_Beardsley.jpg?width=900"
+    }
+   ],
+   "link": "https://commons.wikimedia.org/wiki/File:The_Peacock_Skirt_-_Aubrey_Beardsley.jpg",
+   "id": 3,
+   "decade": 0
+  },
+  {
+   "section": "ilustracion",
+   "title": "Alicia en el país de las maravillas",
+   "author": "John Tenniel",
+   "tags": [
+    "grabado",
+    "libro"
+   ],
+   "createdAt": 3,
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_25.png?width=900"
+    }
+   ],
+   "link": "https://commons.wikimedia.org/wiki/File:Alice_par_John_Tenniel_25.png",
+   "favorite": false,
+   "id": 4,
+   "decade": 0
+  },
+  {
+   "section": "arquitectura",
+   "title": "Sagrada Familia",
+   "author": "Antoni Gaudí",
+   "tags": [
+    "modernismo",
+    "orgánico"
+   ],
+   "createdAt": 4,
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sagrada_Familia_March_2015-14a.jpg?width=900"
+    }
+   ],
+   "link": "https://commons.wikimedia.org/wiki/File:Sagrada_Familia_March_2015-14a.jpg",
+   "id": 5,
+   "decade": 0
+  },
+  {
+   "section": "arquitectura",
+   "title": "Fallingwater",
+   "author": "Frank Lloyd Wright",
+   "tags": [
+    "orgánico",
+    "paisaje"
+   ],
+   "createdAt": 5,
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wrightfallingwater.jpg?width=900"
+    }
+   ],
+   "link": "https://commons.wikimedia.org/wiki/File:Wrightfallingwater.jpg",
+   "id": 6,
+   "decade": 1930
+  },
+  {
+   "section": "arquitectura",
+   "title": "Villa Savoye",
+   "author": "Le Corbusier",
+   "tags": [
+    "moderno",
+    "blanco"
+   ],
+   "createdAt": 6,
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Villa_Savoye_(8237925975).jpg?width=900"
+    }
+   ],
+   "link": "https://commons.wikimedia.org/wiki/File:Villa_Savoye_(8237925975).jpg",
+   "id": 7,
+   "decade": 1920
+  },
+  {
+   "section": "arquitectura",
+   "title": "Pabellón de Barcelona",
+   "author": "Ludwig Mies van der Rohe",
+   "tags": [
+    "minimal",
+    "materiales"
+   ],
+   "createdAt": 7,
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jfader_barca_pavillion.jpg?width=900"
+    }
+   ],
+   "link": "https://commons.wikimedia.org/wiki/File:Jfader_barca_pavillion.jpg",
+   "id": 8,
+   "decade": 1920
+  },
+  {
+   "section": "moda",
+   "title": "Costumes Parisiens (1914)",
+   "author": "George Barbier",
+   "tags": [
+    "art déco",
+    "figurín"
+   ],
+   "createdAt": 8,
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Costumes_Parisiens_(1914)_fashion_illustration_in_high_resolution_by_George_Barbier._Original_from_The_Rijksmuseum._Digitally_enhanced_by_rawpixel._-_50805012053.jpg?width=900"
+    }
+   ],
+   "link": "https://commons.wikimedia.org/wiki/File:Costumes_Parisiens_(1914)_fashion_illustration_in_high_resolution_by_George_Barbier._Original_from_The_Rijksmuseum._Digitally_enhanced_by_rawpixel._-_50805012053.jpg",
+   "id": 9,
+   "decade": 1910
+  },
+  {
+   "section": "moda",
+   "title": "L'embarras du choix",
+   "author": "Georges Lepape",
+   "tags": [
+    "art déco",
+    "color"
+   ],
+   "createdAt": 9,
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges_Lepape_-_Gazette_du_bon_ton_-_L'embarras_du_choix.jpg?width=900"
+    }
+   ],
+   "link": "https://commons.wikimedia.org/wiki/File:Georges_Lepape_-_Gazette_du_bon_ton_-_L'embarras_du_choix.jpg",
+   "id": 10,
+   "decade": 1910
+  },
+  {
+   "section": "moda",
+   "title": "Hindoustan, robe-manteau",
+   "author": "Paul Poiret",
+   "tags": [
+    "figurín",
+    "oriental"
+   ],
+   "createdAt": 10,
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gazette_du_Bon_Ton%2C_1920_-_No._8%2C_Pl._59_Hindoustan_Robe-manteau%2C_de_Paul_Poiret_(titel_op_object)%2C_RP-P-2009-1949-4.jpg?width=900"
+    }
+   ],
+   "link": "https://commons.wikimedia.org/wiki/File:Gazette_du_Bon_Ton%2C_1920_-_No._8%2C_Pl._59_Hindoustan_Robe-manteau%2C_de_Paul_Poiret_(titel_op_object)%2C_RP-P-2009-1949-4.jpg",
+   "id": 11,
+   "decade": 1920
+  },
+  {
+   "section": "moda",
+   "title": "Costumes Parisiens (1913)",
+   "author": "George Barbier",
+   "tags": [
+    "figurín",
+    "color"
+   ],
+   "createdAt": 11,
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Costumes_Parisiens_(1913)_fashion_illustration_in_high_resolution_by_George_Barbier._Original_from_The_Rijksmuseum._Digitally_enhanced_by_rawpixel._-_50805758931.jpg?width=900"
+    }
+   ],
+   "link": "https://commons.wikimedia.org/wiki/File:Costumes_Parisiens_(1913)_fashion_illustration_in_high_resolution_by_George_Barbier._Original_from_The_Rijksmuseum._Digitally_enhanced_by_rawpixel._-_50805758931.jpg",
+   "id": 12,
+   "decade": 1910
+  },
+  {
+   "section": "mobiliario",
+   "title": "Silla Wassily",
+   "author": "Marcel Breuer",
+   "tags": [
+    "bauhaus",
+    "metal"
+   ],
+   "createdAt": 12,
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bauhaus_Chair_Breuer.png?width=900"
+    }
+   ],
+   "link": "https://commons.wikimedia.org/wiki/File:Bauhaus_Chair_Breuer.png",
+   "id": 13,
+   "decade": 1920
+  },
+  {
+   "section": "mobiliario",
+   "title": "Silla Nº 14",
+   "author": "Michael Thonet",
+   "tags": [
+    "madera curvada",
+    "clásico"
+   ],
+   "createdAt": 13,
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thonet_Chair_No._14.JPG?width=900"
+    }
+   ],
+   "link": "https://commons.wikimedia.org/wiki/File:Thonet_Chair_No._14.JPG",
+   "id": 14,
+   "decade": 0
+  },
+  {
+   "section": "mobiliario",
+   "title": "Silla Roja y Azul",
+   "author": "Gerrit Rietveld",
+   "tags": [
+    "de stijl",
+    "color"
+   ],
+   "createdAt": 14,
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rietveld_chair_1.JPG?width=900"
+    }
+   ],
+   "link": "https://commons.wikimedia.org/wiki/File:Rietveld_chair_1.JPG",
+   "id": 15,
+   "decade": 1910
+  },
+  {
+   "section": "mobiliario",
+   "title": "LCW Lounge Chair Wood",
+   "author": "Charles y Ray Eames",
+   "tags": [
+    "madera",
+    "mid-century"
+   ],
+   "createdAt": 15,
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/LCW_(Lounge_Chair_Wood)_Chair_by_Charles_and_Ray_Eames%2C_Honolulu_Museum_of_Art_4410.1.JPG?width=900"
+    }
+   ],
+   "link": "https://commons.wikimedia.org/wiki/File:LCW_(Lounge_Chair_Wood)_Chair_by_Charles_and_Ray_Eames%2C_Honolulu_Museum_of_Art_4410.1.JPG",
+   "id": 16,
+   "decade": 1940
+  },
+  {
+   "section": "arte-plastico",
+   "title": "La noche estrellada",
+   "author": "Vincent van Gogh",
+   "tags": [
+    "pintura",
+    "color"
+   ],
+   "createdAt": 16,
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=900"
+    }
+   ],
+   "link": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+   "id": 17,
+   "decade": 0
+  },
+  {
+   "section": "arte-plastico",
+   "title": "El beso",
+   "author": "Gustav Klimt",
+   "tags": [
+    "pintura",
+    "dorado"
+   ],
+   "createdAt": 17,
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg?width=900"
+    }
+   ],
+   "link": "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg",
+   "id": 18,
+   "decade": 1900
+  },
+  {
+   "section": "arte-plastico",
+   "title": "Composición VIII",
+   "author": "Vasili Kandinsky",
+   "tags": [
+    "abstracto",
+    "geometría"
+   ],
+   "createdAt": 18,
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vassily_Kandinsky%2C_1923_-_Composition_8%2C_huile_sur_toile%2C_140_cm_x_201_cm%2C_Mus%C3%A9e_Guggenheim%2C_New_York.jpg?width=900"
+    }
+   ],
+   "link": "https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky%2C_1923_-_Composition_8%2C_huile_sur_toile%2C_140_cm_x_201_cm%2C_Mus%C3%A9e_Guggenheim%2C_New_York.jpg",
+   "id": 19,
+   "decade": 1920
+  },
+  {
+   "section": "arte-plastico",
+   "title": "La joven de la perla",
+   "author": "Johannes Vermeer",
+   "tags": [
+    "pintura",
+    "retrato"
+   ],
+   "createdAt": 19,
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1665_Girl_with_a_Pearl_Earring.jpg?width=900"
+    }
+   ],
+   "link": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg",
+   "id": 20,
+   "decade": 0
+  },
+  {
+   "section": "fotografia",
+   "title": "Blackpool, 1994",
+   "author": "Martin Parr",
+   "tags": [
+    "color",
+    "costumbrismo"
+   ],
+   "createdAt": 20,
+   "images": [
+    {
+     "url": "https://martinparr.com/wp-content/uploads/2023/09/LON138504-768x630.jpg"
+    }
+   ],
+   "link": "https://martinparr.com/",
+   "id": 21,
+   "decade": 1990
+  },
+  {
+   "section": "fotografia",
+   "title": "Positano, 2013",
+   "author": "Martin Parr",
+   "tags": [
+    "playa",
+    "color"
+   ],
+   "createdAt": 21,
+   "images": [
+    {
+     "url": "https://martinparr.com/wp-content/uploads/2023/09/LON154547-768x512.jpg"
+    }
+   ],
+   "link": "https://martinparr.com/",
+   "id": 22,
+   "decade": 2010
+  },
+  {
+   "section": "fotografia",
+   "title": "Málaga, desayuno buffet, 2022",
+   "author": "Martin Parr",
+   "tags": [
+    "costumbrismo"
+   ],
+   "createdAt": 22,
+   "images": [
+    {
+     "url": "https://martinparr.com/wp-content/uploads/2023/09/MG1151888-768x512.jpg"
+    }
+   ],
+   "link": "https://martinparr.com/",
+   "id": 23,
+   "decade": 2020
+  },
+  {
+   "section": "fotografia",
+   "title": "Chew Stoke, cream tea, 1992",
+   "author": "Martin Parr",
+   "tags": [
+    "flash"
+   ],
+   "createdAt": 23,
+   "images": [
+    {
+     "url": "https://martinparr.com/wp-content/uploads/2022/11/LON29652.jpg"
+    }
+   ],
+   "link": "https://martinparr.com/",
+   "id": 24,
+   "decade": 1990
+  },
+  {
+   "section": "arte-plastico",
+   "title": "A Bigger Splash",
+   "author": "David Hockney",
+   "tags": [
+    "pintura",
+    "piscina",
+    "color"
+   ],
+   "createdAt": 24,
+   "images": [
+    {
+     "url": "https://www.hockney.com/img/gallery/paintings/60s/67A34.jpg"
+    }
+   ],
+   "link": "https://www.hockney.com/works/paintings/60s",
+   "id": 25,
+   "decade": 1960
+  },
+  {
+   "section": "arte-plastico",
+   "title": "Portrait of an Artist (Pool with Two Figures)",
+   "author": "David Hockney",
+   "tags": [
+    "pintura",
+    "piscina",
+    "retrato"
+   ],
+   "createdAt": 25,
+   "images": [
+    {
+     "url": "https://www.hockney.com/img/gallery/paintings/70s/72A33.jpg"
+    }
+   ],
+   "link": "https://www.hockney.com/works/paintings/70s",
+   "id": 26,
+   "decade": 1970
+  },
+  {
+   "section": "arte-plastico",
+   "title": "Mr. and Mrs. Clark and Percy",
+   "author": "David Hockney",
+   "tags": [
+    "pintura",
+    "retrato"
+   ],
+   "createdAt": 26,
+   "images": [
+    {
+     "url": "https://www.hockney.com/img/gallery/paintings/70s/70A34.jpg"
+    }
+   ],
+   "link": "https://www.hockney.com/works/paintings/70s",
+   "id": 27,
+   "decade": 1970
+  },
+  {
+   "section": "arte-plastico",
+   "title": "El jardín de las delicias",
+   "author": "El Bosco",
+   "tags": [
+    "pintura",
+    "tríptico",
+    "fantástico"
+   ],
+   "createdAt": 27,
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/El_jard%C3%ADn_de_las_Delicias%2C_de_El_Bosco.jpg?width=900"
+    }
+   ],
+   "link": "https://commons.wikimedia.org/wiki/File:El_jard%C3%ADn_de_las_Delicias%2C_de_El_Bosco.jpg",
+   "id": 28,
+   "decade": 0
+  },
+  {
+   "section": "arte-plastico",
+   "title": "La danza",
+   "author": "Henri Matisse",
+   "tags": [],
+   "createdAt": 28,
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Matissedance.jpg?width=900"
+    }
+   ],
+   "link": "https://commons.wikimedia.org/wiki/File:Matissedance.jpg",
+   "id": 29,
+   "decade": 1910
+  },
+  {
+   "createdAt": 1795539942259,
+   "title": "tomate glitch",
+   "author": "yo",
+   "section": "video",
+   "tags": [
+    "glitch",
+    "yo"
+   ],
+   "link": "",
+   "images": [
+    {
+     "url": "/uploads/650857d9783f40c7a82ec8dfc5e33b40.mp4"
+    }
+   ],
+   "id": 30,
+   "decade": null
+  },
+  {
+   "createdAt": 1795609517627,
+   "title": "People's Flowers",
+   "author": "Richard Estes",
+   "section": "arte-plastico",
+   "tags": [
+    "street",
+    "reflejos"
+   ],
+   "link": "",
+   "images": [
+    {
+     "url": "/uploads/ae9c81d765be4ef797c2a482c2950a32.png"
+    }
+   ],
+   "id": 31,
+   "decade": null
+  },
+  {
+   "createdAt": 1795610298263,
+   "title": "Heydar Aliyev",
+   "author": "Zaha Hadid",
+   "section": "arquitectura",
+   "tags": [
+    "orgánico"
+   ],
+   "link": "",
+   "images": [
+    {
+     "url": "/uploads/71e051f6f5324a978ada412cc926c8b8.png"
+    }
+   ],
+   "id": 32,
+   "decade": null
+  },
+  {
+   "createdAt": 1795537304427,
+   "title": ".",
+   "author": "unknown",
+   "section": "ilustracion",
+   "tags": [
+    "handsketch"
+   ],
+   "link": "",
+   "images": [
+    {
+     "url": "/uploads/91bc78cabde3477493e99820eb474164.png"
+    },
+    {
+     "url": "/uploads/45832f245ec44e3e8916be53fc1918e8.png"
+    }
+   ],
+   "id": 33,
+   "decade": 2020
+  },
+  {
+   "createdAt": 1795611311125,
+   "title": "The Americans",
+   "author": "Robert Frank",
+   "section": "fotografia",
+   "tags": [
+    "street",
+    "bnw"
+   ],
+   "link": "",
+   "images": [
+    {
+     "url": "/uploads/1320ee99e635431daf810cf0c64423e6.png"
+    }
+   ],
+   "id": 34,
+   "decade": 1950
+  },
+  {
+   "createdAt": 1795611400460,
+   "title": "Young man on a horse",
+   "author": "Vivian Maier",
+   "section": "fotografia",
+   "tags": [
+    "street",
+    "bnw"
+   ],
+   "link": "",
+   "images": [
+    {
+     "url": "/uploads/156e6446b1364d14a6f7e4bb72ecb469.png"
+    }
+   ],
+   "id": 35,
+   "decade": 1950
+  },
+  {
+   "createdAt": 1795614966335,
+   "title": ".",
+   "author": "Andres Gil",
+   "section": "ia",
+   "decade": 2020,
+   "tags": [],
+   "link": "https://andresgil.xyz/",
+   "images": [
+    {
+     "url": "/uploads/d5e6db584e244e679d5967e36122142b.png"
+    },
+    {
+     "url": "/uploads/50c673a10d0d40a28d3454cb8f9def3b.png"
+    },
+    {
+     "url": "/uploads/35c23e676f2a4185ab0cdac7cabd52d9.png"
+    }
+   ],
+   "id": 36
+  },
+  {
+   "createdAt": 1795615194776,
+   "title": "Estrés",
+   "author": "Andres Gil",
+   "section": "ia",
+   "decade": 1920,
+   "tags": [],
+   "link": "",
+   "images": [
+    {
+     "url": "/uploads/949b3f2035004984aebfc58e91e129b8.png"
+    },
+    {
+     "url": "/uploads/6b121bed182e43529dda661d5dfe7808.png"
+    },
+    {
+     "url": "/uploads/c7c166e62e634ef0b9dec0bf9a35cb88.png"
+    }
+   ],
+   "id": 37
+  }
+ ],
+ "seeded": [
+  "arquitectura/Fallingwater",
+  "arquitectura/Pabellón de Barcelona",
+  "arquitectura/Sagrada Familia",
+  "arquitectura/Villa Savoye",
+  "arte-plastico/A Bigger Splash",
+  "arte-plastico/Composición VIII",
+  "arte-plastico/El beso",
+  "arte-plastico/El jardín de las delicias",
+  "arte-plastico/La danza",
+  "arte-plastico/La joven de la perla",
+  "arte-plastico/La noche estrellada",
+  "arte-plastico/Mr. and Mrs. Clark and Percy",
+  "arte-plastico/Portrait of an Artist (Pool with Two Figures)",
+  "fotografia/Blackpool, 1994",
+  "fotografia/Chew Stoke, cream tea, 1992",
+  "fotografia/Málaga, desayuno buffet, 2022",
+  "fotografia/Positano, 2013",
+  "ilustracion/Alicia en el país de las maravillas",
+  "ilustracion/Job",
+  "ilustracion/La gran ola de Kanagawa",
+  "ilustracion/The Peacock Skirt",
+  "mobiliario/LCW Lounge Chair Wood",
+  "mobiliario/Silla Nº 14",
+  "mobiliario/Silla Roja y Azul",
+  "mobiliario/Silla Wassily",
+  "moda/Costumes Parisiens (1913)",
+  "moda/Costumes Parisiens (1914)",
+  "moda/Hindoustan, robe-manteau",
+  "moda/L'embarras du choix"
+ ]
+}
