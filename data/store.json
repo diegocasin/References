@@ -1,5 +1,5 @@
 {
- "nextId": 44,
+ "nextId": 49,
  "refs": [
   {
    "section": "ilustracion",
@@ -658,7 +658,7 @@
    "title": "Estrés",
    "author": "Andres Gil",
    "section": "ia",
-   "decade": 1920,
+   "decade": 2020,
    "tags": [],
    "link": "",
    "images": [
@@ -796,6 +796,116 @@
     }
    ],
    "id": 43
+  },
+  {
+   "createdAt": 1795806188834,
+   "title": ".",
+   "author": "Jasper Morrison",
+   "section": "mobiliario",
+   "decade": 2010,
+   "tags": [
+    "mobiliario",
+    "silla"
+   ],
+   "link": "",
+   "images": [
+    {
+     "url": "/uploads/a6279eb14c284ba3b0071f523c8894dc.png"
+    },
+    {
+     "url": "/uploads/9f5ec6dc94a847538ef91052c8d65302.png"
+    },
+    {
+     "url": "/uploads/40bf9f63898347e2962e3fb608d1c486.png"
+    },
+    {
+     "url": "/uploads/12bc136311f4481a891792d06ad664b6.png"
+    }
+   ],
+   "id": 44
+  },
+  {
+   "createdAt": 1795806303009,
+   "title": "Copenhagen",
+   "author": "André Ricard",
+   "section": "mobiliario",
+   "decade": 1960,
+   "tags": [
+    "plástico"
+   ],
+   "link": "",
+   "images": [
+    {
+     "url": "/uploads/bb50f94079b746f6b6e781714000dcad.png"
+    },
+    {
+     "url": "/uploads/4f9943659c6b457fb0bc96dd13db3312.png"
+    }
+   ],
+   "id": 45
+  },
+  {
+   "createdAt": 1795806420366,
+   "title": "Tatu",
+   "author": "André Ricard",
+   "section": "mobiliario",
+   "decade": 1970,
+   "tags": [
+    "plástico",
+    "luminaria",
+    "mobiliario",
+    "santa&cole"
+   ],
+   "link": "",
+   "images": [
+    {
+     "url": "/uploads/22ec73efe39049518ebf09c97522b9bc.png"
+    },
+    {
+     "url": "/uploads/e411d419d11e484c89bfa95082dc1ca2.png"
+    },
+    {
+     "url": "/uploads/f660d245d5a6445e9164b2af65ee0e34.png"
+    }
+   ],
+   "id": 46
+  },
+  {
+   "createdAt": 1795806596452,
+   "title": "Braun",
+   "author": "Dieter Rams",
+   "section": "mobiliario",
+   "decade": 1950,
+   "tags": [
+    "bauhaus"
+   ],
+   "link": "",
+   "images": [
+    {
+     "url": "/uploads/f7d0566d731f42d49410876ec7041e87.png"
+    }
+   ],
+   "id": 47
+  },
+  {
+   "createdAt": 1795806695871,
+   "title": ".",
+   "author": "Raymond Loewy",
+   "section": "mobiliario",
+   "decade": 1930,
+   "tags": [
+    "styling"
+   ],
+   "link": "",
+   "images": [
+    {
+     "url": "/uploads/582e1bb90c5c40deb601589528b829cc.png"
+    },
+    {
+     "url": "/uploads/9da6c3cb0f92435b88a028f29e12de23.png"
+    }
+   ],
+   "id": 48
   }
  ],
  "seeded": [
