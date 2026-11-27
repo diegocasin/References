@@ -1,5 +1,5 @@
 {
- "nextId": 38,
+ "nextId": 44,
  "refs": [
   {
    "section": "ilustracion",
@@ -7,7 +7,8 @@
    "author": "Katsushika Hokusai",
    "tags": [
     "grabado",
-    "ukiyo-e"
+    "ukiyo-e",
+    "oriental"
    ],
    "createdAt": 0,
    "images": [
@@ -25,7 +26,7 @@
    "author": "Alphonse Mucha",
    "tags": [
     "art nouveau",
-    "cartel"
+    "poster"
    ],
    "createdAt": 1,
    "images": [
@@ -42,7 +43,7 @@
    "title": "The Peacock Skirt",
    "author": "Aubrey Beardsley",
    "tags": [
-    "blanco y negro",
+    "bnw",
     "línea"
    ],
    "createdAt": 2,
@@ -85,7 +86,13 @@
    "createdAt": 4,
    "images": [
     {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sagrada_Familia_March_2015-14a.jpg?width=900"
+     "url": "/uploads/e99998edfefc4d3d864fcb041a2af353.png"
+    },
+    {
+     "url": "/uploads/76e75bdfa1f840bea4264ac075e7a6f7.png"
+    },
+    {
+     "url": "/uploads/505e2f530e5940688d8e4e5b05705829.png"
     }
    ],
    "link": "https://commons.wikimedia.org/wiki/File:Sagrada_Familia_March_2015-14a.jpg",
@@ -115,13 +122,18 @@
    "title": "Villa Savoye",
    "author": "Le Corbusier",
    "tags": [
-    "moderno",
-    "blanco"
+    "moderno"
    ],
    "createdAt": 6,
    "images": [
     {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Villa_Savoye_(8237925975).jpg?width=900"
+     "url": "/uploads/fbfdc6c4fcf3499ea0560b5cf0dcd0bf.png"
+    },
+    {
+     "url": "/uploads/0af84d271f474d28ab6fa7a366343a18.png"
+    },
+    {
+     "url": "/uploads/ee0a56c6c6024e83860077a2d58c8dbe.png"
     }
    ],
    "link": "https://commons.wikimedia.org/wiki/File:Villa_Savoye_(8237925975).jpg",
@@ -133,13 +145,15 @@
    "title": "Pabellón de Barcelona",
    "author": "Ludwig Mies van der Rohe",
    "tags": [
-    "minimal",
-    "materiales"
+    "minimal"
    ],
    "createdAt": 7,
    "images": [
     {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jfader_barca_pavillion.jpg?width=900"
+     "url": "/uploads/a28fcb11e7584112afa4d9b996948423.png"
+    },
+    {
+     "url": "/uploads/ab845b169a15432ca5d796a8adf73b90.png"
     }
    ],
    "link": "https://commons.wikimedia.org/wiki/File:Jfader_barca_pavillion.jpg",
@@ -169,8 +183,7 @@
    "title": "L'embarras du choix",
    "author": "Georges Lepape",
    "tags": [
-    "art déco",
-    "color"
+    "art déco"
    ],
    "createdAt": 9,
    "images": [
@@ -204,10 +217,7 @@
    "section": "moda",
    "title": "Costumes Parisiens (1913)",
    "author": "George Barbier",
-   "tags": [
-    "figurín",
-    "color"
-   ],
+   "tags": [],
    "createdAt": 11,
    "images": [
     {
@@ -224,12 +234,14 @@
    "author": "Marcel Breuer",
    "tags": [
     "bauhaus",
-    "metal"
+    "metal",
+    "mobiliario",
+    "silla"
    ],
    "createdAt": 12,
    "images": [
     {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bauhaus_Chair_Breuer.png?width=900"
+     "url": "/uploads/ba25f72cab324f5ea50f39ee3421b7fa.png"
     }
    ],
    "link": "https://commons.wikimedia.org/wiki/File:Bauhaus_Chair_Breuer.png",
@@ -242,7 +254,9 @@
    "author": "Michael Thonet",
    "tags": [
     "madera curvada",
-    "clásico"
+    "clásico",
+    "mobiliario",
+    "silla"
    ],
    "createdAt": 13,
    "images": [
@@ -260,12 +274,13 @@
    "author": "Gerrit Rietveld",
    "tags": [
     "de stijl",
-    "color"
+    "mobiliario",
+    "silla"
    ],
    "createdAt": 14,
    "images": [
     {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rietveld_chair_1.JPG?width=900"
+     "url": "/uploads/db7aae85d7274ba9a3d0ffcb9c82a942.png"
     }
    ],
    "link": "https://commons.wikimedia.org/wiki/File:Rietveld_chair_1.JPG",
@@ -278,12 +293,14 @@
    "author": "Charles y Ray Eames",
    "tags": [
     "madera",
-    "mid-century"
+    "mid-century",
+    "mobiliario",
+    "silla"
    ],
    "createdAt": 15,
    "images": [
     {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/LCW_(Lounge_Chair_Wood)_Chair_by_Charles_and_Ray_Eames%2C_Honolulu_Museum_of_Art_4410.1.JPG?width=900"
+     "url": "/uploads/be212f2e141a47c284eba69d608aaa47.png"
     }
    ],
    "link": "https://commons.wikimedia.org/wiki/File:LCW_(Lounge_Chair_Wood)_Chair_by_Charles_and_Ray_Eames%2C_Honolulu_Museum_of_Art_4410.1.JPG",
@@ -294,10 +311,7 @@
    "section": "arte-plastico",
    "title": "La noche estrellada",
    "author": "Vincent van Gogh",
-   "tags": [
-    "pintura",
-    "color"
-   ],
+   "tags": [],
    "createdAt": 16,
    "images": [
     {
@@ -312,10 +326,7 @@
    "section": "arte-plastico",
    "title": "El beso",
    "author": "Gustav Klimt",
-   "tags": [
-    "pintura",
-    "dorado"
-   ],
+   "tags": [],
    "createdAt": 17,
    "images": [
     {
@@ -349,7 +360,6 @@
    "title": "La joven de la perla",
    "author": "Johannes Vermeer",
    "tags": [
-    "pintura",
     "retrato"
    ],
    "createdAt": 19,
@@ -367,7 +377,6 @@
    "title": "Blackpool, 1994",
    "author": "Martin Parr",
    "tags": [
-    "color",
     "costumbrismo"
    ],
    "createdAt": 20,
@@ -384,10 +393,7 @@
    "section": "fotografia",
    "title": "Positano, 2013",
    "author": "Martin Parr",
-   "tags": [
-    "playa",
-    "color"
-   ],
+   "tags": [],
    "createdAt": 21,
    "images": [
     {
@@ -436,11 +442,7 @@
    "section": "arte-plastico",
    "title": "A Bigger Splash",
    "author": "David Hockney",
-   "tags": [
-    "pintura",
-    "piscina",
-    "color"
-   ],
+   "tags": [],
    "createdAt": 24,
    "images": [
     {
@@ -455,11 +457,7 @@
    "section": "arte-plastico",
    "title": "Portrait of an Artist (Pool with Two Figures)",
    "author": "David Hockney",
-   "tags": [
-    "pintura",
-    "piscina",
-    "retrato"
-   ],
+   "tags": [],
    "createdAt": 25,
    "images": [
     {
@@ -475,7 +473,6 @@
    "title": "Mr. and Mrs. Clark and Percy",
    "author": "David Hockney",
    "tags": [
-    "pintura",
     "retrato"
    ],
    "createdAt": 26,
@@ -493,8 +490,6 @@
    "title": "El jardín de las delicias",
    "author": "El Bosco",
    "tags": [
-    "pintura",
-    "tríptico",
     "fantástico"
    ],
    "createdAt": 27,
@@ -570,10 +565,16 @@
    "images": [
     {
      "url": "/uploads/71e051f6f5324a978ada412cc926c8b8.png"
+    },
+    {
+     "url": "/uploads/0673ce47b0fb49988519d14118c710ab.png"
+    },
+    {
+     "url": "/uploads/9b10b9d6b05047988e9c30108fdeda55.png"
     }
    ],
    "id": 32,
-   "decade": null
+   "decade": 2010
   },
   {
    "createdAt": 1795537304427,
@@ -672,6 +673,129 @@
     }
    ],
    "id": 37
+  },
+  {
+   "createdAt": 1795616380353,
+   "title": ".",
+   "author": "Jean Jacques Sempe-France",
+   "section": "ilustracion",
+   "decade": 1960,
+   "tags": [
+    "línea",
+    "handsketch"
+   ],
+   "link": "",
+   "images": [
+    {
+     "url": "/uploads/bbea5e99f28e406fa1dbc3718c9cec08.png"
+    },
+    {
+     "url": "/uploads/652c63eda994428e8ae0a447887d7d6c.png"
+    }
+   ],
+   "id": 38
+  },
+  {
+   "section": "arte-plastico",
+   "title": "La mujer del sombrero",
+   "author": "Henri Matisse",
+   "tags": [
+    "retrato"
+   ],
+   "decade": 1900,
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Matisse-Woman-with-a-Hat.jpg?width=900"
+    }
+   ],
+   "link": "https://commons.wikimedia.org/wiki/File:Matisse-Woman-with-a-Hat.jpg",
+   "createdAt": 1795616728873,
+   "id": 39
+  },
+  {
+   "section": "arte-plastico",
+   "title": "El estudio rojo",
+   "author": "Henri Matisse",
+   "tags": [],
+   "decade": 1910,
+   "images": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L%27Atelier_rouge%2C_par_Henri_Matisse.jpg?width=900"
+    }
+   ],
+   "link": "https://commons.wikimedia.org/wiki/File:L%27Atelier_rouge%2C_par_Henri_Matisse.jpg",
+   "createdAt": 1795616728913,
+   "id": 40
+  },
+  {
+   "createdAt": 1795684975522,
+   "title": ".",
+   "author": "unknow",
+   "section": "arte-plastico",
+   "decade": 2020,
+   "tags": [
+    "raw"
+   ],
+   "link": "",
+   "images": [
+    {
+     "url": "/uploads/6866893e2e834126a09cc0acaf10b2e0.jpg"
+    },
+    {
+     "url": "/uploads/25aa859f49b3423893997774b5c2e20e.jpg"
+    }
+   ],
+   "id": 41
+  },
+  {
+   "createdAt": 1795685203327,
+   "title": ".",
+   "author": "Alexander McQueen",
+   "section": "moda",
+   "decade": 2000,
+   "tags": [
+    "concept",
+    "volumen"
+   ],
+   "link": "",
+   "images": [
+    {
+     "url": "/uploads/4e6c8b5328ed403a91394c4f6702a76f.png"
+    },
+    {
+     "url": "/uploads/66c5a8a8d1c04195ab29336932038df7.png"
+    },
+    {
+     "url": "/uploads/7742241dc1f64ce3aa3b609d0f7a2680.png"
+    }
+   ],
+   "id": 42
+  },
+  {
+   "createdAt": 1795686716498,
+   "title": "Casa Orgánica",
+   "author": "Javier Senosiain",
+   "section": "arquitectura",
+   "decade": 1980,
+   "tags": [
+    "orgánico"
+   ],
+   "link": "",
+   "images": [
+    {
+     "url": "/uploads/b593d8e9bc7d41d29418cada50606c7e.png"
+    },
+    {
+     "url": "/uploads/686289ac7ea14f318522abb70db10534.png"
+    },
+    {
+     "url": "/uploads/a2689bd7fe1e411882b9584b335f48b1.png"
+    },
+    {
+     "url": "/uploads/7a64439fca604822bd4c7134159281a9.png"
+    }
+   ],
+   "id": 43
   }
  ],
  "seeded": [

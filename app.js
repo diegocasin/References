@@ -733,6 +733,15 @@ form.addEventListener("submit", async (e) => {
   reload();
 });
 
+// ---------- Tema ----------
+function setTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  localStorage.setItem("referencias-theme", theme);
+  $("#theme-toggle").setAttribute("aria-pressed", theme === "dark");
+}
+$("#theme-toggle").onclick = () => setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
+$("#theme-toggle").setAttribute("aria-pressed", document.documentElement.dataset.theme === "dark");
+
 // ---------- Idioma ----------
 function setLang(next) {
   lang = next;
